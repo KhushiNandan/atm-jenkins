@@ -14,8 +14,8 @@
         <maven.compiler.release>17</maven.compiler.release>
         <junit.version>5.11.0</junit.version>
 
-        <sonar.projectKey>atm-banking-system</sonar.projectKey>
-        <sonar.projectName>ATM Banking System</sonar.projectName>
+        <sonar.projectKey>jenkins-atm</sonar.projectKey>
+        <sonar.projectName>jenkins-atm</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
     </properties>
 
